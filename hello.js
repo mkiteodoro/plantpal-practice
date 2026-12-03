@@ -2,6 +2,9 @@ const readings = [
   { name: "Monstera", moisture: 22 },
   { name: "Snake Plant", moisture: 15 },
   { name: "Pothos", moisture: 64 },
+  { name: "Boston Fern", moisture: 78 },
+  { name: "ZZ Plant", moisture: 12 },
+  { name: "Peace Lily", moisture: 30 }, //It does not need water because it is 30, and the condition is below 30 not below & equal to 30.
 ];
 
 function needsWater(list) {
